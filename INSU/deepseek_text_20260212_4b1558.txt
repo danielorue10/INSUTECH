@@ -1,0 +1,3 @@
+# Imagen para compartir en redes sociales
+# Crea una imagen con el logo y texto "Servicio Técnico Profesional"
+# Fondo azul (#2563eb) con logo blanco

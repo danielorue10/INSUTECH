@@ -1,0 +1,9 @@
+
+---
+
+# 🖼️ **6. assets/images/ - Archivos adicionales**
+
+## **favicon.ico** (32x32)
+```bash
+# Genera tu favicon en https://favicon.io
+# Coloca el archivo descargado aquí
